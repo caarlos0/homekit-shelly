@@ -6,7 +6,7 @@ require (
 	github.com/brutella/hap v0.0.35
 	github.com/caarlos0/env/v10 v10.0.0
 	github.com/charmbracelet/log v1.0.0
-	github.com/eclipse/paho.mqtt.golang v1.5.1
+	github.com/eclipse/paho.mqtt.golang v1.5.2
 )
 
 require (
